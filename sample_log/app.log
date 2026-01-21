@@ -1,0 +1,5 @@
+2026-01-20T10:15:31Z INFO auth user_login user_id=42 latency_ms=120
+2026-01-20T10:15:34Z ERROR api request_failed endpoint=/payments latency_ms=842
+2026-01-20T10:16:02Z INFO api request_ok endpoint=/payments latency_ms=210
+2026-01-20T10:17:45Z WARN db slow_query query_time_ms=1320
+2026-01-20T10:18:10Z ERROR auth invalid_token user_id=77 latency_ms=95

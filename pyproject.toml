@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "incidentpulse"
+version = "0.1.0"
+description = "Turn raw logs into anomaly alerts and readable incident reports."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "rich>=13.0",
+  "pandas>=2.0",
+  "pydantic>=2.0",
+]
+
+[project.scripts]
+incidentpulse = "incidentpulse.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
