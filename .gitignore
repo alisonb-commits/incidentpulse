@@ -1,0 +1,18 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# test / lint caches
+.pytest_cache/
+.ruff_cache/
+
+# build artifacts
+dist/
+build/
+*.egg-info/
+
+# generated output
+reports/
